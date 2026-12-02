@@ -1,0 +1,47 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Backend Data & Databases
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/chroma_db/*
+!backend/chroma_db/.gitkeep
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# Node & Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dev-dist/
+.vite/
+
+# Capacitor / Mobile build outputs
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+*.apk
+*.aab
+ios/App/Pods/
+ios/App/build/
+*.xcuserstate
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+{
+  "appId": "com.documind.ai",
+  "appName": "DocuMind AI",
+  "webDir": "dist",
+  "android": {
+    "path": "../android",
+    "allowMixedContent": true
+  },
+  "ios": {
+    "path": "../ios",
+    "contentInset": "automatic"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
